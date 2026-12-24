@@ -9,7 +9,7 @@ I look for systems that pass the usual test and still lead to a wrong decision, 
 ## Accepted papers
 
 **Who Pays for Slow Learning? Relative Adaptation Speed in a Solvable Leader–Follower Market**<br>
-**AAAI-27**, MATH4AI workshop, Montréal<br>
+**AAAI-27**, MATH4AI workshop, Montréal · [Paper](https://github.com/saurav0369/who-pays-for-slow-learning/blob/main/paper/who_pays_for_slow_learning.pdf) · [Code](https://github.com/saurav0369/who-pays-for-slow-learning)<br>
 Two agents learn to trade in a market simple enough to solve exactly. When one adapts too slowly, someone else covers the cost.
 
 **Reason-Code Shopping: Reference-Choice Instability in Credit Adverse-Action Explanations**<br>
