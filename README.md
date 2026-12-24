@@ -10,17 +10,20 @@ Three of my papers were accepted in 2026: one at an **AAAI-27** workshop and two
 
 ## Accepted papers
 
-**Who Pays for Slow Learning? Relative Adaptation Speed in a Solvable Leader–Follower Market**<br>
-**AAAI-27**, MATH4AI workshop, Montréal · [Paper](https://github.com/saurav0369/who-pays-for-slow-learning/blob/main/paper/who_pays_for_slow_learning.pdf) · [Code](https://github.com/saurav0369/who-pays-for-slow-learning)<br>
-Two agents learn to trade in a market simple enough to solve exactly. When one adapts too slowly, someone else covers the cost.
+**[Who Pays for Slow Learning? Relative Adaptation Speed in a Solvable Leader–Follower Market](https://github.com/saurav0369/who-pays-for-slow-learning)**<br>
+**AAAI-27**, MATH4AI workshop, Montréal<br>
+Two agents learn to trade in a market simple enough to solve exactly. In the worked example, if one of them adapts slowly, outside traders pay 20% less. If the other does, they pay 17% more. How informative prices are on average, the thing usually measured, doesn't change at all.<br>
+[Paper](https://github.com/saurav0369/who-pays-for-slow-learning/blob/main/paper/who_pays_for_slow_learning.pdf) · [Repository](https://github.com/saurav0369/who-pays-for-slow-learning)
 
-**Reason-Code Shopping: Reference-Choice Instability in Credit Adverse-Action Explanations**<br>
-**ICAIF '26**, IAFM workshop, Milan · [Paper](https://github.com/saurav0369/reason-code-shopping/blob/main/paper/reason-code-shopping.pdf) · [Code](https://github.com/saurav0369/reason-code-shopping)<br>
-Same model, same score, same denial, but the reasons on the letter change depending on who the applicant is compared with.
+**[Reason-Code Shopping: Reference-Choice Instability in Credit Adverse-Action Explanations](https://github.com/saurav0369/reason-code-shopping)**<br>
+**ICAIF '26**, IAFM workshop, Milan<br>
+Same model, same score, same denial, different reasons on the letter. On simulated applicants, changing only who they are compared with cut how often the letter cites postcode from 24.7% to 12.0%.<br>
+[Paper](https://github.com/saurav0369/reason-code-shopping/blob/main/paper/reason-code-shopping.pdf) · [Repository](https://github.com/saurav0369/reason-code-shopping)
 
-**When Model Error Moves the Boundary: Stress Testing Private-Credit Decision Systems**<br>
-**ICAIF '26**, private-markets workshop, Milan · [Summary](https://saurav0369.github.io/research/private-credit.html)<br>
-A planner can solve its model perfectly and still pick a plan that breaks the loan, if the model leaves out one way for cash to drain.
+**[When Model Error Moves the Boundary: Stress Testing Private-Credit Decision Systems](https://saurav0369.github.io/research/private-credit.html)**<br>
+**ICAIF '26**, private-markets workshop, Milan<br>
+A planner can solve its model perfectly and still break the loan. When the model left out one way for cash to drain, the best plan failed in 14 of 20 simulated cases. With it included, none failed.<br>
+[Summary](https://saurav0369.github.io/research/private-credit.html)
 
 ## Working papers
 
