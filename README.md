@@ -30,6 +30,6 @@ On 400 held-out cases from 2026, gradient boosting ranked upcoming markdowns at 
 SSRN, November 2026 · [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749158) · [Code and data](https://github.com/saurav0369/jcrew-blockers)<br>
 A backtest of 91 credit agreements against 11 real deals.
 
-## Reviewing
+## Peer review
 
-FinFM and MATH4AI workshops, AAAI-27.
+This season I also reviewed papers for two **AAAI-27** workshops: [FinFM](https://finfm.finhorizons.org), on foundation models and generative AI for finance, and [MATH4AI](https://sites.google.com/view/math4aiworkshop2027), on the mathematics behind modern AI.
