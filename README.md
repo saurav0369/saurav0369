@@ -37,6 +37,10 @@ SSRN, November 2026<br>
 A backtest of 91 credit agreements against 11 real deals.<br>
 [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749158) · [Repository](https://github.com/saurav0369/jcrew-blockers)
 
-## Peer review
+## Reviewing
 
-This season I also reviewed papers for two **AAAI-27** workshops: [FinFM](https://finfm.finhorizons.org), on foundation models and generative AI for finance, and [MATH4AI](https://sites.google.com/view/math4aiworkshop2027), on the mathematics behind modern AI.
+Reviewing puts the same question to other people's work: is there enough evidence here? This season I reviewed for three workshops.
+
+- **NeurIPS 2026**, [World Models in Physical AI](https://www.worldmodels-physicalai.com), on learned models that simulate, plan and act in the real world ([reviewer list](https://www.worldmodels-physicalai.com/#reviewer-thanks))
+- **AAAI-27**, [MATH4AI](https://sites.google.com/view/math4aiworkshop2027), on the mathematics behind modern AI
+- **AAAI-27**, [FinFM](https://finfm.finhorizons.org), on foundation models and generative AI for finance
