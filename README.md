@@ -1,8 +1,10 @@
 # Saurav Sharma
 
-Independent researcher in world models, decision-making and finance. BS student, IIT Madras.
+**When is a model good enough to act on?**
 
-I look for systems that pass the usual test and still lead to a wrong decision, and I try to work out why. Three papers from this work have been accepted, one at an **AAAI-27** workshop and two at **ICAIF '26** workshops. Right now I'm working on world models that have to act before they know all the rules.
+I'm an independent researcher and a BS student at IIT Madras. I work on world models and decision-making, mostly in finance. A model can pass every usual test and still lead to the wrong decision, and I try to find out why.
+
+Three of my papers were accepted in 2026: one at an **AAAI-27** workshop and two at **ICAIF '26** workshops. I don't have a lab or an advisor, and I run my experiments on free compute.
 
 [Website](https://saurav0369.github.io) · [SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14078968) · [ORCID](https://orcid.org/0009-0009-7002-9865) · [Email](mailto:sauravsharma0369@gmail.com)
 
