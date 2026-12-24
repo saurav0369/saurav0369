@@ -44,3 +44,7 @@ Reviewing puts the same question to other people's work: is there enough evidenc
 - **NeurIPS 2026**, [World Models in Physical AI](https://www.worldmodels-physicalai.com), on learned models that simulate, plan and act in the real world ([reviewer list](https://www.worldmodels-physicalai.com/#reviewer-thanks))
 - **AAAI-27**, [MATH4AI](https://sites.google.com/view/math4aiworkshop2027), on the mathematics behind modern AI
 - **AAAI-27**, [FinFM](https://finfm.finhorizons.org), on foundation models and generative AI for finance
+
+## Contact
+
+If you work on these questions, or fund people who do, I'd be glad to [hear from you](mailto:sauravsharma0369@gmail.com).
