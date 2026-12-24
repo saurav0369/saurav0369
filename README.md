@@ -9,10 +9,12 @@ I look for systems that pass the usual test and still lead to a wrong decision, 
 
 ## Accepted papers
 
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/venues-narrow.svg">
   <img width="100%" alt="Three accepted papers: the IAFM workshop and the private-markets workshop at ICAIF '26 in Milan, November 2026, and the MATH4AI workshop at AAAI-27 in Montréal, February 2027." src="assets/venues.svg">
 </picture>
+</p>
 
 **Reason-Code Shopping** · *IAFM, ICAIF '26* · [Paper](https://github.com/saurav0369/reason-code-shopping/blob/main/paper/reason-code-shopping.pdf) · [Code](https://github.com/saurav0369/reason-code-shopping)<br>
 Same model, same score, same denial, but the reasons on the letter change depending on who the applicant is compared with.
