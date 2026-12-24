@@ -27,13 +27,15 @@ A planner can solve its model perfectly and still break the loan. When the model
 
 ## Working papers
 
-**LLM Analysts Versus a Data Model on Real Private-Credit Outcomes**<br>
-Draft, December 2026 · [Code and data](https://github.com/saurav0369/bdc-prediction-ledger)<br>
-On 400 held-out cases from 2026, gradient boosting ranked upcoming markdowns at AUC 0.91. LLMs working as single analysts reached 0.64 to 0.81. My forecasts for 2026Q4 are already sealed and timestamped, and I'll score them in public once the filings are out.
+**[LLM Analysts Versus a Data Model on Real Private-Credit Outcomes](https://github.com/saurav0369/bdc-prediction-ledger)**<br>
+Draft, December 2026<br>
+On 400 cases from 2026 that the models could not have seen, gradient boosting ranked upcoming loan markdowns at AUC 0.91. LLMs working as single analysts reached 0.64 to 0.81. My forecasts for 2026Q4 are already sealed and timestamped, and I'll score them in public once the filings are out.<br>
+[Repository](https://github.com/saurav0369/bdc-prediction-ledger) · [Every test so far, failures included](https://github.com/saurav0369/bdc-prediction-ledger/blob/main/docs/SCOREBOARD.md)
 
-**Do J.Crew Blockers Block?**<br>
-SSRN, November 2026 · [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749158) · [Code and data](https://github.com/saurav0369/jcrew-blockers)<br>
-A backtest of 91 credit agreements against 11 real deals.
+**[Do J.Crew Blockers Block?](https://github.com/saurav0369/jcrew-blockers)**<br>
+SSRN, November 2026<br>
+A backtest of 91 credit agreements against 11 real deals.<br>
+[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749158) · [Repository](https://github.com/saurav0369/jcrew-blockers)
 
 ## Peer review
 
